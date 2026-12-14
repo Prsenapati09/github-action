@@ -1,0 +1,14 @@
+name: file validation
+on : push
+
+jobs:
+  validate-file:
+    runs-on: ubuntu-latest
+      - name: git-repo-code
+        uses: actions/checkout@v4
+
+      - name: validate-html
+        run: test -f index.html
+
+      - name : validate-js
+        run : test -f script.js
