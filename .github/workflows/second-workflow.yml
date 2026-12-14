@@ -6,9 +6,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Welcome message"
-        run echo "Welcome to github ci / cd"
+        run: echo "Welcome to github ci / cd"
   job-two:
     runs-on: ubuntu-latest
     steps:
       - name: "bye message"
-        run echo "bye message"
+        run: echo "bye message"
