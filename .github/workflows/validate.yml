@@ -2,9 +2,9 @@ name: file validation
 on : push
 
 jobs:
-
   validate-file:
     runs-on: ubuntu-latest
+    steps:
       - name: git repo code
         uses: actions/checkout@v4
 
