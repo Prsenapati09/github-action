@@ -27,8 +27,5 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: checkout-repo
-        uses: actiona/checkout@v4
-
       - name: security-check
         run: echo "File validation sucessfully"
