@@ -19,7 +19,6 @@ jobs:
       - name: checkout-repo
         run: actions/checkout@v4
 
-    steps:
       - name: validate-js-file
         run: test -f script.js
 
