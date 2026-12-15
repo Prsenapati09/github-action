@@ -7,7 +7,7 @@ jobs:
 
     steps:
       - name: checkout-repo
-        run: actions/checkout@v4
+        uses: actions/checkout@v4
 
       - name : vlidate-html-file
         run: test -f index.html
@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: checkout-repo
-        run: actions/checkout@v4
+        uses: actions/checkout@v4
 
       - name: validate-js-file
         run: test -f script.js
@@ -28,7 +28,7 @@ jobs:
 
     steps:
       - name: checkout-repo
-        run: actiona/checkout@v4
+        uses: actiona/checkout@v4
 
       - name: security-check
         run: echo "File validation sucessfully"
