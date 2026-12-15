@@ -23,7 +23,9 @@ jobs:
         run: test -f script.js
 
   security:
-    needs: [validate-html,validate-js]
+    needs:
+      - validate-html
+      - validate-js
     runs-on: ubuntu-latest
 
     steps:
