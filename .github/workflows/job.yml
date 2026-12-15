@@ -1,0 +1,32 @@
+name: sequential-test
+on : workflow_dispatch
+
+jobs:
+  validate-html:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout-repo
+        run: actions/checkout@v4
+
+      - name : vlidate-html-file
+        run: test -f index.html
+
+  validate-js:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout-repo
+        run: actions/checkout@v4
+
+    steps:
+      - name: validate-js-file
+        run: test -f script.js
+
+  security:
+    needs: [validate-html,validate-js]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: security-check
+        run: echo "File validation sucessfully"
